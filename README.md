@@ -2,7 +2,7 @@
   <img src="./icon.png" width="112" height="112" alt="Логотип ReJimm">
 </p>
 <h1 align="center">ReJimm</h1>
-<p align="center">ICQ-клиент для Android в духе классического Jimm</p>
+<p align="center">ICQ-клиент для Android</p>
 <p align="center">
   <a href="https://github.com/dvgme/rejimm-releases/releases/latest"><strong>Скачать последнюю версию</strong></a> ·
   <a href="https://github.com/dvgme/rejimm-releases/releases">Все версии</a> ·
