@@ -1,0 +1,26 @@
+{
+  "$schema": "https://jimm.online/store/manifest.schema.json",
+  "schema": 1,
+  "id": "rejimm",
+  "name": "ReJimm",
+  "summary": "ICQ-клиент для Android в духе классического Jimm со статусами, историей переписки и смайликами-колобками.",
+  "description": "ReJimm подключается к Jimm Online по протоколу OSCAR. Войдите со своим UIN, чтобы увидеть, кто из друзей в сети, и продолжить переписку.\n\nВыбирайте расширенный статус под настроение, отправляйте классические смайлики и меняйте фон чата. История сообщений хранится на устройстве.\n\nКлиент сам проверяет наличие новых версий на GitHub.",
+  "icon": "https://raw.githubusercontent.com/dvgme/rejimm-releases/main/icon.png",
+  "category": "client",
+  "license": "freeware",
+  "developer": {
+    "name": "dvgme",
+    "url": "https://github.com/dvgme"
+  },
+  "homepage": "https://github.com/dvgme/rejimm-releases",
+  "platforms": [
+    {
+      "os": "android",
+      "min_version": "7.0",
+      "source": {
+        "type": "github",
+        "repo": "dvgme/rejimm-releases"
+      }
+    }
+  ]
+}
