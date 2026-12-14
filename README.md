@@ -11,6 +11,13 @@
 
 ReJimm — бесплатный неофициальный клиент для [Jimm Online](https://jimm.online/). Он подключается к серверу по протоколу OSCAR. Для входа понадобятся UIN и пароль Jimm Online.
 
+<p align="center">
+  <a href="./screenshots/01-contacts.png"><img src="./screenshots/01-contacts.png" width="24%" alt="Список контактов и статусы друзей"></a>
+  <a href="./screenshots/02-chat.png"><img src="./screenshots/02-chat.png" width="24%" alt="Переписка в ReJimm"></a>
+  <a href="./screenshots/03-koloboks.png"><img src="./screenshots/03-koloboks.png" width="24%" alt="Панель классических колобков"></a>
+  <a href="./screenshots/04-xstatus.png"><img src="./screenshots/04-xstatus.png" width="24%" alt="Выбор расширенного статуса"></a>
+</p>
+
 ## Возможности
 
 - Список контактов показывает, кто сейчас в сети.

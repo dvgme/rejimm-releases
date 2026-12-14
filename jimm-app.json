@@ -22,5 +22,11 @@
         "repo": "dvgme/rejimm-releases"
       }
     }
+  ],
+  "screenshots": [
+    "https://raw.githubusercontent.com/dvgme/rejimm-releases/main/screenshots/01-contacts.png",
+    "https://raw.githubusercontent.com/dvgme/rejimm-releases/main/screenshots/02-chat.png",
+    "https://raw.githubusercontent.com/dvgme/rejimm-releases/main/screenshots/03-koloboks.png",
+    "https://raw.githubusercontent.com/dvgme/rejimm-releases/main/screenshots/04-xstatus.png"
   ]
 }
